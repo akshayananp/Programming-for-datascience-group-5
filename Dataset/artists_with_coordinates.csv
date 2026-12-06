@@ -55,23 +55,23 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 53,Young Thug,Male,United States,English,Hip-Hop,Solo,2011,30933.8,10464.2,20472.3,2792.1,28141.7,2026-07-01,15,90.97395082401775,True,"Atlanta, Georgia, U.S.",33.74889,-84.39
 54,Farruko,Male,United States,Spanish,Reggaeton,Solo,2009,29775.3,8548.7,21237.2,4615.9,25159.4,2026-07-01,17,84.4975533411922,True,"Bayamón, Puerto Rico",18.38,-66.16333
 55,Shawn Mendes,Male,Canada,English,Pop,Solo,2014,29471.1,28781.0,699.0,22074.9,7396.2,2026-07-01,12,25.096450420920835,False,"Toronto, Ontario, Canada",43.6525,-79.38167
-56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29462.8,0.0,29449.0,0.0,2026-07-01,16,0.0,False,"Redditch, Worcestershire, England",52.3065,-1.9457
+56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29449.0,0.0,29449.0,0.0,2026-07-01,16,0.0,False,"Redditch, Worcestershire, England",52.3065,-1.9457
 57,Queen,Male,United Kingdom,English,Rock,Group,1973,29370.0,29307.6,70.8,26931.7,2438.3,2026-07-01,53,8.302008852570651,False,"London, England",51.50722,-0.1275
 58,Sam Smith,Male,United Kingdom,English,Pop,Solo,2012,29197.2,24125.8,5078.3,17995.2,11202.0,2026-07-01,14,38.366692696559944,False,"London, England",51.50722,-0.1275
-59,One Direction,Mixed,United Kingdom,English,Pop,Group,2011,28889.5,28898.2,0.0,28801.9,87.6,2026-07-01,15,0.30322435486941623,False,"London, England",51.50722,-0.1275
+59,One Direction,Mixed,United Kingdom,English,Pop,Group,2011,28889.5,28889.5,0.0,28801.9,87.6,2026-07-01,15,0.30322435486941623,False,"London, England",51.50722,-0.1275
 60,Metro Boomin,Male,United States,English,Hip-Hop,Solo,2013,28848.7,13945.2,14911.9,119.7,28729.0,2026-07-01,13,99.58507662390332,True,"St. Louis, Missouri, U.S.",38.62722,-90.19778
 61,Olivia Rodrigo,Female,United States,English,Pop,Solo,2021,28799.7,28797.6,2.2,26750.5,2049.2,2026-07-01,5,7.115351896026693,False,"Murrieta, California, U.S.",33.56944,-117.2025
-62,Adele,Female,United Kingdom,English,Pop,Solo,2008,28690.5,28699.5,0.0,28537.7,152.8,2026-07-01,18,0.5325804708875761,False,"London, England",51.50722,-0.1275
+62,Adele,Female,United Kingdom,English,Pop,Solo,2008,28690.5,28690.5,0.0,28537.7,152.8,2026-07-01,18,0.5325804708875761,False,"London, England",51.50722,-0.1275
 63,Pritam,Male,India,Hindi,Pop,Solo,2001,28543.9,25181.4,3362.5,11.7,28532.2,2026-07-01,25,99.95901050662313,False,"Calcutta, West Bengal, India",22.5675,88.37
 64,Katy Perry,Female,United States,English,Pop,Solo,2001,28248.0,25287.5,2977.8,19629.7,8618.3,2026-07-01,25,30.50941659586519,False,"Santa Barbara, California, U.S.",34.417,-119.7
 65,Gunna,Male,United States,English,Hip-Hop,Solo,2013,28195.8,12491.3,15715.6,7949.8,20246.0,2026-07-01,13,71.80502060590584,True,"College Park, Georgia, U.S.",33.6175,-84.4675
-66,Arctic Monkeys,Male,United Kingdom,English,Rock,Group,2005,28155.4,28166.2,0.0,28130.4,25.0,2026-07-01,21,0.0887929136151502,False,"Sheffield, England",53.38083,-1.47028
+66,Arctic Monkeys,Male,United Kingdom,English,Rock,Group,2005,28155.4,28155.4,0.0,28130.4,25.0,2026-07-01,21,0.0887929136151502,False,"Sheffield, England",53.38083,-1.47028
 67,Fuerza Regida,Male,United States,Spanish,Latin,Group,2018,27466.8,19814.7,7652.1,11576.2,15890.6,2026-07-01,8,57.85384536968267,False,"San Bernardino, California, U.S.",34.10417,-117.29222
 68,Junior H,Male,Mexico,Spanish,Regional Mexican,Solo,2019,27406.8,18341.2,9084.4,13658.7,13748.1,2026-07-01,7,50.16309820920356,False,"Cerano, Guanajuato, Mexico",21.017,-101.267
 69,"Tyler, The Creator",Male,United States,English,Hip-Hop,Solo,2009,27125.8,23925.9,3208.7,11656.5,15469.3,2026-07-01,17,57.02799548769069,False,"Hawthorne, California, U.S.",33.91722,-118.34861
 70,Selena Gomez,Female,United States,English,Pop,Solo,2008,26895.1,16017.5,10884.4,10921.5,15973.6,2026-07-01,18,59.392231298638045,False,"Grand Prairie, Texas, US",32.71528,-96.96611
 71,Ty Dolla $ign,Male,United States,English,R&B,Solo,2011,26465.2,5073.8,21394.8,318.4,26146.8,2026-07-01,15,98.79691066003657,True,"Los Angeles, California, U.S.",34.05,-118.25
-72,The Beatles,Male,United Kingdom,English,Rock,Group,1962,26130.5,26138.7,2.2,26123.0,7.5,2026-07-01,64,0.028702091425728556,False,"Liverpool, England",53.4072,-2.9917
+72,The Beatles,Male,United Kingdom,English,Rock,Group,1962,26130.5,26130.5,2.2,26123.0,7.5,2026-07-01,64,0.028702091425728556,False,"Liverpool, England",53.4072,-2.9917
 73,Pitbull,Male,United States,English,Pop,Solo,2004,25875.8,18250.9,7641.0,2321.7,23554.1,2026-07-01,22,91.02752378670418,False,"Miami, Florida, U.S.",25.77417,-80.19361
 74,Nicky Jam,Male,United States,Spanish,Reggaeton,Solo,1995,25875.4,11175.4,14672.0,2972.5,22902.9,2026-07-01,31,88.51225488301631,True,"Lawrence, Massachusetts, U.S.",42.70694,-71.16361
 75,Playboi Carti,Male,United States,English,Hip-Hop,Solo,2011,25818.4,15382.2,10446.9,10109.8,15708.6,2026-07-01,15,60.84265485080408,False,"Atlanta, Georgia, US",33.74889,-84.39
@@ -90,7 +90,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 88,Twenty One Pilots,Male,United States,English,Alternative,Group,2009,22475.8,22215.2,269.1,22142.6,333.2,2026-07-01,17,1.482483382126554,False,"Columbus, Ohio, U.S.",39.96222,-83.00056
 89,Disney,Mixed,United States,English,Soundtrack,Group,1949,22236.1,287.8,21966.6,0.0,22236.1,2026-07-01,77,100.0,True,,,
 90,Arcángel,Male,United States,Spanish,Reggaeton,Solo,2004,21937.3,8927.4,13023.3,3007.0,18930.3,2026-07-01,22,86.29275252651875,True,"New York City, New York, U.S.",40.7128,-74.0061
-91,Red Hot Chili Peppers,Mixed,United States,English,Rock,Group,1984,21873.8,21884.2,0.0,21872.4,1.4,2026-07-01,42,0.0064003511049749015,False,"Los Angeles, California, U.S.",34.05,-118.25
+91,Red Hot Chili Peppers,Mixed,United States,English,Rock,Group,1984,21873.8,21873.8,0.0,21872.4,1.4,2026-07-01,42,0.0064003511049749015,False,"Los Angeles, California, U.S.",34.05,-118.25
 92,Camila Cabello,Female,Cuba,English,Pop,Solo,2012,21546.2,12365.6,9186.0,6409.3,15136.9,2026-07-01,14,70.25322330619784,False,"Cojímar, Habana del Este, Cuba",23.135,-82.394
 93,$uicideboy$,Male,United States,English,Hip-Hop,Group,2014,21202.3,20357.3,851.6,16646.9,4555.4,2026-07-01,12,21.485404885319046,False,"New Orleans, Louisiana, U.S.",29.9761,-90.0783
 94,OneRepublic,Mixed,United States,English,Pop,Group,2007,21182.2,19519.4,1669.7,17506.6,3675.6,2026-07-01,19,17.35230523741632,False,"Colorado Springs, Colorado, U.S.",38.85778,-104.60583
@@ -134,7 +134,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 132,Luis Miguel,Male,Mexico,Spanish,Latin,Solo,1982,17314.1,17301.5,20.0,17281.0,33.1,2026-07-01,44,0.1911736677043566,False,"San Juan, Puerto Rico",18.40639,-66.06389
 133,Demi Lovato,Female,United States,English,Pop,Solo,2008,17119.5,11625.6,5498.6,10006.0,7113.5,2026-07-01,18,41.55203130932562,False,"Albuquerque, New Mexico, U.S.",35.08444,-106.65167
 134,Akon,Male,Senegal,English,R&B,Solo,2004,17056.0,8007.4,9059.5,4403.1,12652.9,2026-07-01,22,74.1844512195122,True,"St. Louis, Missouri, U.S.",38.62722,-90.19778
-135,AC/DC,Male,Australia,English,Rock,Group,1975,17010.5,17018.0,0.0,17010.5,0.0,2026-07-01,51,0.0,False,"Sydney, New South Wales, Australia",-33.86778,151.21
+135,AC/DC,Male,Australia,English,Rock,Group,1975,17010.5,17010.5,0.0,17010.5,0.0,2026-07-01,51,0.0,False,"Sydney, New South Wales, Australia",-33.86778,151.21
 136,Sebastian Yatra,Male,Colombia,Spanish,Latin,Solo,2013,16984.3,10969.8,6018.9,4419.3,12565.0,2026-07-01,13,73.98008749256667,False,"Medellín, Antioquia, Colombia",6.23083,-75.59056
 137,Carín León,Male,Mexico,Spanish,Regional Mexican,Solo,2010,16969.4,10480.8,6497.7,7429.1,9540.3,2026-07-01,16,56.220608860655055,False,"Hermosillo, Sonora, Mexico",29.09889,-110.95417
 138,Alan Walker,Male,Norway,English,EDM,Solo,2014,16893.4,13879.3,3019.1,5321.5,11571.9,2026-07-01,12,68.49953236175074,False,"Northampton, England",52.2303748,-0.8937527
@@ -142,11 +142,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 140,Fleetwood Mac,Mixed,United Kingdom,English,Rock,Group,1967,16577.5,16577.5,0.0,16567.4,10.1,2026-07-01,59,0.060925953853114154,False,"London, England",51.50722,-0.1275
 141,Hozier,Male,Ireland,English,Rock,Solo,2013,16556.5,15920.4,641.8,15519.5,1037.0,2026-07-01,13,6.263401081146378,False,"Newcastle, County Wicklow, Ireland",53.0692,-6.0621
 142,Ellie Goulding,Female,United Kingdom,English,Pop,Solo,2009,16553.3,11362.1,5197.6,8685.9,7867.4,2026-07-01,17,47.527683301818975,False,"Hereford, Herefordshire, England",52.056,-2.716
-143,Radiohead,Male,United Kingdom,English,Rock,Group,1992,16454.9,16461.5,3.0,16382.5,72.4,2026-07-01,34,0.43999051954129165,False,"Abingdon, Oxfordshire, England",51.67167,-1.27833
+143,Radiohead,Male,United Kingdom,English,Rock,Group,1992,16454.9,16454.9,3.0,16382.5,72.4,2026-07-01,34,0.43999051954129165,False,"Abingdon, Oxfordshire, England",51.67167,-1.27833
 144,Big Sean,Male,United States,English,Hip-Hop,Solo,2007,16428.9,12009.4,4364.5,2139.0,14289.9,2026-07-01,19,86.9802603947921,False,"Santa Monica, California, U.S.",34.02194,-118.48139
 145,Flo Rida,Male,United States,English,Hip-Hop,Solo,2007,16366.1,14784.2,1492.7,4359.8,12006.3,2026-07-01,19,73.36078845907087,False,"Miami Gardens, Florida, U.S.",25.94194,-80.25639
 146,P!nk,Female,United States,English,Pop,Solo,2000,16271.6,7125.4,9125.0,11023.0,5248.6,2026-07-01,26,32.25620098822489,True,"Doylestown, Pennsylvania, U.S.",40.31278,-75.12889
-147,Nirvana,Male,United States,English,Rock,Group,1989,16228.7,16236.0,0.0,16228.7,0.0,2026-07-01,37,0.0,False,"Aberdeen, Washington, U.S.",46.95861,-123.81056
+147,Nirvana,Male,United States,English,Rock,Group,1989,16228.7,16228.7,0.0,16228.7,0.0,2026-07-01,37,0.0,False,"Aberdeen, Washington, U.S.",46.95861,-123.81056
 148,Pop Smoke,Male,United States,English,Hip-Hop,Solo,2018,16217.4,14631.5,1588.4,7841.6,8375.8,2026-07-01,8,51.64699643592684,False,"Brooklyn, New York City, U.S.",40.65,-73.95
 149,Britney Spears,Female,United States,English,Pop,Solo,1998,16148.3,14108.3,2048.1,13480.8,2667.5,2026-07-01,28,16.518766681322493,False,"McComb, Mississippi, U.S.",31.2444722,-90.4715917
 150,James Arthur,Male,United Kingdom,English,Pop,Solo,2012,16111.6,14817.7,1297.6,12881.3,3230.3,2026-07-01,14,20.049529531517667,False,"Middlesbrough, North Yorkshire, England",54.57611,-1.23472
@@ -191,7 +191,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 189,Jul,Male,France,French,Hip-Hop,Solo,2013,14127.8,11142.3,2993.2,8903.2,5224.6,2026-07-01,13,36.9809878395787,False,"Marseille, France",43.2964,5.37
 190,2Pac,Male,United States,English,Hip-Hop,Solo,1991,14116.7,13659.9,462.4,5423.2,8693.5,2026-07-01,35,61.58308953225612,False,"Manhattan, New York City, U.S.",40.7127,-74.0059
 191,Gorillaz,Male,United Kingdom,English,Alternative,Group,2001,14104.4,14087.5,23.4,3963.9,10140.5,2026-07-01,25,71.896004083832,False,"London, England",51.50722,-0.1275
-192,Lewis Capaldi,Male,United Kingdom,English,Pop,Solo,2017,14087.8,14091.2,0.0,13608.5,479.3,2026-07-01,9,3.4022345575604427,False,"Glasgow, Scotland",55.86111,-4.25
+192,Lewis Capaldi,Male,United Kingdom,English,Pop,Solo,2017,14087.8,14087.8,0.0,13608.5,479.3,2026-07-01,9,3.4022345575604427,False,"Glasgow, Scotland",55.86111,-4.25
 193,Grupo Frontera,Male,United States,Spanish,Regional Mexican,Group,2022,13999.3,8094.6,5914.6,2001.5,11997.8,2025-07-01,3,85.7028565714,False,"Edinburg, Texas, U.S.",26.30417,-98.16389
 194,Camilo,Male,Colombia,Spanish,Pop,Solo,2007,13994.1,8290.1,5703.9,3475.3,10518.8,2026-07-01,19,75.16596279860798,False,"Medellín, Antioquia, Colombia",6.23083,-75.59056
 195,Lenny Tavárez,Male,United States,Spanish,Reggaeton,Solo,2009,13994.0,944.9,13049.1,136.0,13858.0,2026-07-01,17,99.02815492353866,True,"San Juan, Puerto Rico",18.40639,-66.06389
@@ -200,7 +200,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 198,Bryson Tiller,Male,United States,English,R&B,Solo,2011,13890.6,13739.5,155.6,8915.5,4975.1,2026-07-01,15,35.81630743092451,False,"Louisville, Kentucky, U.S.",38.25611,-85.75139
 199,Rels B,Male,Spain,Spanish,Hip-Hop,Solo,2014,13734.1,11278.9,2462.0,8953.7,4780.4,2026-07-01,12,34.80679476631159,False,"Palma de Mallorca, Spain",39.567,2.65
 200,Roddy Ricch,Male,United States,English,Hip-Hop,Solo,2017,13692.0,6665.0,7030.0,4971.3,8720.7,2026-07-01,9,63.691936897458376,True,"Compton, California, U.S.",33.89667,-118.225
-201,Guns N' Roses,Male,United States,English,Rock,Group,1985,13683.0,13689.3,0.0,13682.2,0.8,2026-07-01,41,0.005846671051669956,False,"Los Angeles, California, U.S.",34.05,-118.25
+201,Guns N' Roses,Male,United States,English,Rock,Group,1985,13683.0,13683.0,0.0,13682.2,0.8,2026-07-01,41,0.005846671051669956,False,"Los Angeles, California, U.S.",34.05,-118.25
 202,Mariah Carey,Female,United States,English,Pop,Solo,1990,13650.2,12396.8,1258.3,10348.7,3301.5,2026-07-01,36,24.186458806464373,False,"Huntington, New York, US",40.86,-73.35222
 203,Noah Kahan,Male,United States,English,Folk,Solo,2017,13543.1,12815.1,728.0,10726.1,2817.0,2026-07-01,9,20.800259910950963,False,"Strafford, Vermont, U.S.",43.87,-72.37722
 204,Megan Thee Stallion,Female,United States,English,Hip-Hop,Solo,2016,13532.0,7853.3,5683.7,4660.7,8871.3,2026-07-01,10,65.5579367425362,False,"San Antonio, Texas, U.S.",29.425,-98.4939
@@ -209,19 +209,19 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 207,Martin Garrix,Male,Netherlands,English,EDM,Solo,2012,13468.7,12222.3,1249.7,1202.8,12265.9,2026-07-01,14,91.0696652238152,False,"Amstelveen, Netherlands",52.3,4.85
 208,Banda MS de Sergio Lizárraga,Male,Mexico,Spanish,Regional Mexican,Group,2003,13433.6,12366.7,1072.9,11154.7,2278.9,2026-07-01,23,16.96417937112911,False,"Mazatlán, Sinaloa, México",23.217,-106.417
 209,Pink Floyd,Male,United Kingdom,English,Rock,Group,1967,13404.2,11623.7,1790.5,13400.7,3.5,2026-07-01,59,0.02611121887169693,False,"London, England",51.50722,-0.1275
-210,mgk,Male,United States,English,Hip-Hop,Solo,2006,13398.3,13409.8,0.0,4665.5,8732.8,2026-07-01,20,65.17841815752745,False,"Houston, Texas, U.S.",29.75667,-95.36528
+210,mgk,Male,United States,English,Hip-Hop,Solo,2006,13398.3,13398.3,0.0,4665.5,8732.8,2026-07-01,20,65.17841815752745,False,"Houston, Texas, U.S.",29.75667,-95.36528
 211,Wisin & Yandel,Male,United States,Spanish,Reggaeton,Group,1998,13323.2,8971.1,4360.5,5734.4,7588.8,2026-07-01,28,56.95928905968536,False,"Cayey, Puerto Rico",18.11167,-66.16583
 212,Dr. Dre,Male,United States,English,Hip-Hop,Solo,1984,13320.3,8568.7,4751.6,464.4,12855.9,2026-07-01,42,96.5135920362154,False,"Compton, California, U.S.",33.89667,-118.225
 213,Mora,Male,United States,Spanish,Reggaeton,Solo,2017,13291.0,10113.7,3183.3,4068.1,9222.9,2026-07-01,9,69.39206982168385,False,"San Juan, Puerto Rico",18.40639,-66.06389
-214,Cigarettes After Sex,Mixed,United States,English,Alternative,Group,2008,13287.0,13294.9,0.0,13287.0,0.0,2026-07-01,18,0.0,False,"El Paso, Texas, U.S.",31.75917,-106.48861
+214,Cigarettes After Sex,Mixed,United States,English,Alternative,Group,2008,13287.0,13287.0,0.0,13287.0,0.0,2026-07-01,18,0.0,False,"El Paso, Texas, U.S.",31.75917,-106.48861
 215,Childish Gambino,Male,United States,English,Hip-Hop,Solo,2008,13281.8,12309.2,978.1,11171.3,2110.5,2026-07-01,18,15.890165489617372,False,"Edwards Air Force Base, California, U.S.",34.90556,-117.88361
 216,Wisin,Male,United States,Spanish,Reggaeton,Solo,2000,13273.4,4702.2,8580.5,575.4,12698.0,2026-07-01,26,95.66501423900434,True,"Cayey, Puerto Rico",18.11167,-66.16583
 217,Major Lazer,Mixed,United States,English,EDM,Group,2009,13220.4,11619.7,1604.0,45.4,13175.0,2026-07-01,17,99.65659132855285,False,"Los Angeles, California, U.S.",34.05,-118.25
 218,John Mayer,Male,United States,English,Pop,Solo,1999,13208.3,12134.4,1076.8,11821.4,1386.9,2026-07-01,27,10.500215773415203,False,"Bridgeport, Connecticut, U.S.",41.18639,-73.19556
 219,Miguel,Male,United States,English,R&B,Solo,2010,13065.7,7612.4,5460.1,5541.7,7524.0,2026-07-01,16,57.58589283390862,False,"Oakland, California, US",37.80444,-122.27083
 220,Lil Nas X,Male,United States,English,Hip-Hop,Solo,2018,13039.8,12982.3,59.7,7413.1,5626.7,2026-07-01,8,43.15020169020997,False,"Atlanta, Georgia, U.S.",33.74889,-84.39
-221,System Of A Down,Male,United States,English,Metal,Group,1998,13009.4,13017.1,0.0,12963.5,45.9,2026-07-01,28,0.3528218057712116,False,"Glendale, California, U.S.",34.14611,-118.255
-222,Logic,Male,United States,English,Hip-Hop,Solo,2009,12994.4,12999.7,0.0,5593.4,7401.0,2026-07-01,17,56.955303823185375,False,"Rockville, Maryland, U.S.",39.08,-77.14278
+221,System Of A Down,Male,United States,English,Metal,Group,1998,13009.4,13009.4,0.0,12963.5,45.9,2026-07-01,28,0.3528218057712116,False,"Glendale, California, U.S.",34.14611,-118.255
+222,Logic,Male,United States,English,Hip-Hop,Solo,2009,12994.4,12994.4,0.0,5593.4,7401.0,2026-07-01,17,56.955303823185375,False,"Rockville, Maryland, U.S.",39.08,-77.14278
 223,ABBA,Mixed,Sweden,English,Pop,Group,1972,12992.2,10479.5,2516.3,12992.2,0.0,2026-07-01,54,0.0,False,"Stockholm, Sweden",59.32944,18.06861
 224,Becky G,Female,United States,Spanish,Latin,Solo,2013,12985.2,8772.2,4216.8,2160.8,10824.4,2026-07-01,13,83.3595169885716,False,"Inglewood, California, U.S.",33.9575,-118.34611
 225,Yandel,Male,United States,Spanish,Reggaeton,Solo,2003,12929.7,5938.5,6997.8,1490.1,11439.6,2026-07-01,23,88.47537065825193,True,"Cayey, Puerto Rico",18.11167,-66.16583
@@ -258,11 +258,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 256,MC Ryan SP,Male,Brazil,Portuguese,Hip-Hop,Solo,2019,11715.1,1404.1,10305.2,7.7,11707.4,2026-07-01,7,99.93427286152058,True,,,
 257,Chris Stapleton,Male,United States,English,Country,Solo,2015,11678.7,9802.2,1883.1,9721.8,1956.9,2026-07-01,11,16.756145803899404,False,"Lexington, Kentucky, U.S.",38.04639,-84.49694
 258,French Montana,Male,Morocco,English,Hip-Hop,Solo,2002,11640.6,6067.8,5576.2,325.2,11315.4,2026-07-01,24,97.20632957064068,False,"Casablanca, Morocco",33.533,-7.583
-259,Melanie Martinez,Female,United States,English,Pop,Solo,2014,11632.9,11637.4,0.0,11489.7,143.2,2026-07-01,12,1.2309914122875636,False,"New York City, U.S.",40.7128,-74.0061
+259,Melanie Martinez,Female,United States,English,Pop,Solo,2014,11632.9,11632.9,0.0,11489.7,143.2,2026-07-01,12,1.2309914122875636,False,"New York City, U.S.",40.7128,-74.0061
 260,Elvis Presley,Male,United States,English,Rock,Solo,1954,11588.8,11545.0,47.3,10653.5,935.3,2025-07-01,71,8.070723457131024,False,"Tupelo, Mississippi, US",34.25972,-88.72583
 261,Rick Ross,Male,United States,English,Hip-Hop,Solo,2006,11575.2,3209.4,8365.8,747.3,10827.9,2026-07-01,20,93.54395604395603,True,"Clarksdale, Mississippi, U.S.",34.2,-90.567
 262,Cris MJ,Male,Chile,Spanish,Reggaeton,Solo,2019,11566.2,7224.2,4349.4,4663.0,6903.2,2026-07-01,7,59.68425239058636,False,"La Serena, Chile",-29.9,-71.25
-263,Zedd,Male,Russia,English,EDM,Solo,2010,11481.4,11486.5,0.0,235.7,11245.7,2026-07-01,16,97.94711446339296,False,"Saratov, Russian SFSR, Soviet Union",51.53,46.035
+263,Zedd,Male,Russia,English,EDM,Solo,2010,11481.4,11481.4,0.0,235.7,11245.7,2026-07-01,16,97.94711446339296,False,"Saratov, Russian SFSR, Soviet Union",51.53,46.035
 264,Paramore,Mixed,United States,English,Rock,Group,2005,11480.4,8241.1,3243.6,11420.3,60.1,2026-07-01,21,0.5235009233127765,False,"Franklin, Tennessee, U.S.",35.92917,-86.8575
 265,Chance the Rapper,Male,United States,English,Hip-Hop,Solo,2012,11475.1,3956.3,7518.7,545.7,10929.4,2026-07-01,14,95.24448588683322,True,"Chicago, Illinois, U.S.",41.88194,-87.62778
 266,Ninho,Male,France,French,Hip-Hop,Solo,2017,11459.5,7069.7,4399.6,5201.4,6258.1,2026-07-01,9,54.61058510406214,False,"Paris, France",48.8567,2.3522
@@ -273,9 +273,9 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 271,Skrillex,Male,United States,English,EDM,Solo,2010,11198.8,5328.3,5873.2,961.9,10236.9,2026-07-01,16,91.41068685930635,True,"Los Angeles, California, U.S.",34.05,-118.25
 272,DJ Khaled,Male,United States,English,Hip-Hop,Solo,2006,11196.0,10287.7,908.3,656.6,10539.4,2026-07-01,20,94.13540550196498,False,"New Orleans, Louisiana, U.S.",29.9761,-90.0783
 273,Wizkid,Male,Nigeria,English,Afrobeats,Solo,2011,11149.0,3260.0,7882.2,1292.0,9857.0,2026-07-01,15,88.41151672795766,True,"Ojuelegba, Lagos, Nigeria",6.50927,3.36685
-274,Oasis,Male,United Kingdom,English,Rock,Group,1994,11063.6,11073.6,0.0,11061.4,2.2,2026-07-01,32,0.01988502838135869,False,"Manchester, England",53.47944,-2.24528
+274,Oasis,Male,United Kingdom,English,Rock,Group,1994,11063.6,11063.6,0.0,11061.4,2.2,2026-07-01,32,0.01988502838135869,False,"Manchester, England",53.47944,-2.24528
 275,Christina Aguilera,Female,United States,English,Pop,Solo,1999,11060.5,6055.9,5004.6,4661.1,6399.4,2026-07-01,27,57.85814384521495,False,"New York City, US",40.7128,-74.0061
-276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11056.2,0.0,11051.4,0.0,2026-07-01,27,0.0,False,"Des Moines, Iowa, U.S.",41.59083,-93.62083
+276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11051.4,0.0,11051.4,0.0,2026-07-01,27,0.0,False,"Des Moines, Iowa, U.S.",41.59083,-93.62083
 277,Irshad Kamil,Male,India,Hindi,Filmi,Solo,2004,11014.9,5793.9,5236.3,0.0,11014.9,2026-07-01,22,100.0,False,,,
 278,Little Mix,Female,United Kingdom,English,Pop,Group,2011,10985.7,0.0,11024.9,6916.9,4068.8,2026-07-01,15,37.03723932020718,True,"London, England",51.50722,-0.1275
 279,Beéle,Male,Colombia,Spanish,Reggaeton,Solo,2019,10974.0,9511.5,1474.2,3645.8,7328.2,2026-07-01,7,66.77783852742847,False,"Barranquilla, Atlántico, Colombia",10.98333,-74.80194
@@ -283,11 +283,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 281,Mitski,Female,Japan,English,Alternative,Solo,2012,10939.4,9358.8,1614.9,10795.1,144.3,2026-07-01,14,1.319085141781085,False,"Mie Prefecture, Japan",34.7,136.5
 282,Tainy,Male,United States,Spanish,Reggaeton,Solo,2006,10933.4,10905.7,38.0,8.1,10925.3,2026-07-01,20,99.92591508588362,False,"San Juan, Puerto Rico",18.40639,-66.06389
 283,Zé Neto & Cristiano,Male,Brazil,Portuguese,Sertanejo,Group,2011,10914.2,9203.4,1721.9,8573.2,2341.0,2026-07-01,15,21.44912132817797,False,,,
-284,Rammstein,Male,Germany,German,Metal,Group,1995,10902.6,10910.3,0.0,10773.4,129.2,2026-07-01,31,1.1850384311998972,False,"Berlin, Germany",52.52,13.405
+284,Rammstein,Male,Germany,German,Metal,Group,1995,10902.6,10902.6,0.0,10773.4,129.2,2026-07-01,31,1.1850384311998972,False,"Berlin, Germany",52.52,13.405
 285,Labrinth,Male,United Kingdom,English,Pop,Solo,2010,10783.2,7412.3,3373.2,5819.8,4963.4,2026-07-01,16,46.029008086653306,False,"Hackney, London, England",51.55,-0.05833
 286,Chencho Corleone,Male,United States,Spanish,Reggaeton,Solo,1999,10776.2,10712.3,63.9,291.9,10484.3,2026-07-01,27,97.2912529463076,False,"Guayama, Puerto Rico",17.97417,-66.11
 287,Darell,Male,United States,Spanish,Reggaeton,Solo,2010,10772.0,595.6,10180.6,689.2,10082.8,2026-07-01,16,93.60193093204605,True,Puerto Rico,18.217,-66.5
-288,Bon Jovi,Male,United States,English,Rock,Group,1984,10771.3,10772.2,0.6,10575.9,195.4,2026-07-01,42,1.8140800089125733,False,"Sayreville, New Jersey, U.S.",40.4625,-74.325
+288,Bon Jovi,Male,United States,English,Rock,Group,1984,10771.3,10771.3,0.6,10575.9,195.4,2026-07-01,42,1.8140800089125733,False,"Sayreville, New Jersey, U.S.",40.4625,-74.325
 289,The Killers,Male,United States,English,Rock,Group,2004,10767.6,1893.8,8878.2,10569.4,198.2,2026-07-01,22,1.8407073071065045,True,"Las Vegas, Nevada, U.S.",36.16917,-115.14056
 290,blink-182,Male,United States,English,Rock,Group,1995,10760.4,10630.4,133.8,10584.7,175.7,2026-07-01,31,1.632838927920895,False,"Poway, California, U.S.",32.97,-117.03861
 291,Summer Walker,Female,United States,English,R&B,Solo,2018,10756.4,7776.1,2980.3,3834.9,6921.5,2026-07-01,8,64.34773716113197,False,"Atlanta, Georgia, U.S.",33.74889,-84.39
@@ -309,7 +309,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 307,Burna Boy,Male,Nigeria,English,Afrobeats,Solo,2012,10290.6,2289.2,8003.8,4395.8,5894.8,2026-07-01,14,57.2833459662216,True,"Port Harcourt, Rivers State, Nigeria",4.82417,7.03361
 308,Danny Ocean,Male,Venezuela,Spanish,Latin,Solo,2009,10234.3,8102.5,2138.3,6955.0,3279.3,2026-07-01,17,32.04225008061128,False,"Caracas, Venezuela",10.50611,-66.91444
 309,Meek Mill,Male,United States,English,Hip-Hop,Solo,2003,10231.2,7551.1,2685.0,2118.4,8112.8,2026-07-01,23,79.29470638830244,False,"Philadelphia, Pennsylvania, U.S.",39.9528,-75.1636
-310,My Chemical Romance,Male,United States,English,Rock,Group,2002,10180.2,10185.8,0.0,10132.8,47.4,2026-07-01,24,0.4656097129722402,False,"New Jersey, U.S.",40.0,-74.5
+310,My Chemical Romance,Male,United States,English,Rock,Group,2002,10180.2,10180.2,0.0,10132.8,47.4,2026-07-01,24,0.4656097129722402,False,"New Jersey, U.S.",40.0,-74.5
 311,Alessia Cara,Female,Canada,English,Pop,Solo,2015,10179.3,6431.1,3750.4,5420.2,4759.1,2026-07-01,11,46.752723664692084,False,"Mississauga, Ontario, Canada",43.6,-79.65
 312,Vishal-Shekhar,Male,India,Hindi,Filmi,Group,1999,10165.0,8858.9,1312.6,6.7,10158.3,2026-07-01,27,99.93408755533693,False,"Mumbai, Maharashtra, India",19.07611,72.8775
 313,Paulo Londra,Male,Argentina,Spanish,Hip-Hop,Solo,2017,10160.5,8082.0,2081.7,6415.1,3745.4,2026-07-01,9,36.8623591358693,False,"Córdoba, Argentina",-31.417,-64.183
@@ -321,12 +321,12 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 319,Central Cee,Male,United Kingdom,English,Hip-Hop,Solo,2014,10095.5,6587.0,3508.5,5050.9,5044.6,2026-07-01,12,49.96879797929771,False,"Notting Hill, London, England",51.5096,-0.2043
 320,League of Legends,Mixed,United States,English,Soundtrack,Group,2009,10048.3,3456.4,6591.9,257.0,9791.3,2026-07-01,17,97.442353432919,True,,,
 321,Mac DeMarco,Male,Canada,English,Rock,Solo,2012,9970.2,9813.7,161.5,9795.8,174.4,2026-07-01,14,1.74921265370805,False,"Duncan, British Columbia, Canada",48.7786,-123.7081
-322,Benson Boone,Male,United States,English,Pop,Solo,2021,9949.6,9956.4,0.0,9911.9,37.7,2026-07-01,5,0.3789097049127603,False,"Monroe, Washington, U.S.",47.85778,-121.98833
+322,Benson Boone,Male,United States,English,Pop,Solo,2021,9949.6,9949.6,0.0,9911.9,37.7,2026-07-01,5,0.3789097049127603,False,"Monroe, Washington, U.S.",47.85778,-121.98833
 323,Dalex,Male,United States,Spanish,Reggaeton,Solo,2014,9948.7,4105.3,5843.4,471.7,9477.0,2026-07-01,12,95.25867701307708,True,"Philadelphia, Pennsylvania, U.S.",39.9528,-75.1636
 324,Nickelback,Male,Canada,English,Rock,Group,1996,9933.4,9932.9,6.1,9864.7,68.7,2026-07-01,30,0.6916060966033786,False,"Hanna, Alberta, Canada",51.63833,-111.94194
 325,Marc Anthony,Male,United States,Spanish,Latin,Solo,1988,9914.5,6239.0,3689.5,5931.4,3983.1,2026-07-01,38,40.17449190579454,False,"New York City, U.S.",40.7128,-74.0061
-326,Maná,Mixed,Mexico,Spanish,Rock,Group,1987,9914.4,9921.1,0.0,7817.7,2096.7,2026-07-01,39,21.148027112079397,False,"Guadalajara, Jalisco, Mexico",20.67667,-103.3475
-327,Led Zeppelin,Male,United Kingdom,English,Rock,Group,1969,9909.5,9912.8,0.0,9909.5,0.0,2026-07-01,57,0.0,False,"London, England",51.50722,-0.1275
+326,Maná,Mixed,Mexico,Spanish,Rock,Group,1987,9914.4,9914.4,0.0,7817.7,2096.7,2026-07-01,39,21.148027112079397,False,"Guadalajara, Jalisco, Mexico",20.67667,-103.3475
+327,Led Zeppelin,Male,United Kingdom,English,Rock,Group,1969,9909.5,9909.5,0.0,9909.5,0.0,2026-07-01,57,0.0,False,"London, England",51.50722,-0.1275
 328,Måneskin,Mixed,Italy,Italian,Rock,Group,2017,9899.4,9883.0,20.1,9351.9,547.5,2026-07-01,9,5.530638220498212,False,"Rome, Italy",41.89333,12.48278
 329,Florida Georgia Line,Male,United States,English,Country,Group,2010,9869.3,6437.0,3432.3,4558.7,5310.6,2026-07-01,16,53.809287386136816,False,"Nashville, Tennessee, U.S.",36.16222,-86.77444
 330,Luis Fonsi,Male,United States,Spanish,Latin,Solo,1998,9862.6,4889.8,4976.4,1538.9,8323.7,2026-07-01,28,84.39660941333929,True,"San Juan, Puerto Rico",18.40639,-66.06389
@@ -367,7 +367,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 365,Jonas Brothers,Male,United States,English,Pop,Group,2006,8909.9,6844.4,2067.7,6517.9,2392.0,2026-07-01,20,26.846541487558785,False,"Wyckoff, New Jersey, U.S.",40.999093,-74.168849
 366,Hans Zimmer,Male,Germany,German,Soundtrack,Solo,1977,8906.9,8155.5,751.4,5041.5,3865.4,2026-07-01,49,43.39781517699761,False,"Frankfurt, West Germany",50.11056,8.68222
 367,Julia Michaels,Female,United States,English,Pop,Solo,2010,8899.6,4219.1,4681.7,2876.3,6023.3,2026-07-01,16,67.68056991325453,True,"Davenport, Iowa, U.S.",41.55682,-90.603948
-368,Deftones,Male,United States,English,Metal,Group,1995,8848.3,8855.1,0.0,8823.4,24.9,2026-07-01,31,0.2814099883593459,False,"Sacramento, California, U.S.",38.58111,-121.49389
+368,Deftones,Male,United States,English,Metal,Group,1995,8848.3,8848.3,0.0,8823.4,24.9,2026-07-01,31,0.2814099883593459,False,"Sacramento, California, U.S.",38.58111,-121.49389
 369,Clairo,Female,United States,English,Pop,Solo,2012,8831.0,6995.1,1840.3,6603.2,2227.8,2026-07-01,14,25.2270411051976,False,"Atlanta, Georgia, U.S.",33.74889,-84.39
 370,Whitney Houston,Female,United States,English,R&B,Solo,1985,8828.8,7564.4,1267.8,6762.6,2066.2,2026-07-01,41,23.402953968829284,False,"Newark, New Jersey, U.S.",40.7356,-74.1722
 371,Tove Lo,Female,Sweden,English,Pop,Solo,2006,8809.4,5689.4,3122.8,4223.1,4586.3,2026-07-01,20,52.06143437691557,False,"Helsingborg, Sweden",56.05,12.717
@@ -395,14 +395,14 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 393,NLE Choppa,Male,United States,English,Hip-Hop,Solo,2018,8453.7,6568.5,1885.2,4039.2,4414.5,2026-07-01,8,52.21973810284254,False,"Memphis, Tennessee, U.S.",35.14611,-90.05194
 394,GIMS,Male,DR Congo,French,Hip-Hop,Solo,2013,8439.5,6942.6,1509.4,3538.8,4900.7,2026-07-01,13,58.06860596006872,False,"Kinshasa, DR Congo",-4.32194,15.31194
 395,Calibre 50,Male,Mexico,Spanish,Regional Mexican,Group,2010,8433.8,7838.5,603.3,7244.3,1189.5,2026-07-01,16,14.103962626574024,False,"Mazatlán, Sinaloa, Mexico",23.217,-106.417
-396,Chappell Roan,Female,United States,English,Pop,Solo,2017,8382.9,8387.8,0.0,8380.3,2.6,2026-07-01,9,0.03101551968889048,False,"Willard, Missouri, U.S.",37.29444,-93.42333
+396,Chappell Roan,Female,United States,English,Pop,Solo,2017,8382.9,8382.9,0.0,8380.3,2.6,2026-07-01,9,0.03101551968889048,False,"Willard, Missouri, U.S.",37.29444,-93.42333
 397,Stevie Wonder,Male,United States,English,Soul,Solo,1962,8371.5,7723.5,648.0,7485.7,885.8,2026-07-01,64,10.581138386191244,False,"Saginaw, Michigan, U.S.",43.42,-83.95
 398,Juicy J,Male,United States,English,Hip-Hop,Solo,1991,8370.9,1884.2,6486.7,175.8,8195.1,2026-07-01,35,97.89986739777086,True,"Memphis, Tennessee, U.S.",35.14611,-90.05194
 399,Mark Ronson,Male,United Kingdom,English,Pop,Solo,2003,8366.3,6159.1,2210.1,10.3,8356.0,2026-07-01,23,99.87688703488999,False,"London, England",51.50722,-0.1275
 400,Kelly Clarkson,Female,United States,English,Pop,Solo,2002,8339.3,7864.3,477.4,7297.4,1041.9,2026-07-01,24,12.493854400249424,False,"Fort Worth, Texas, U.S.",32.75639,-97.3325
 401,The Offspring,Male,United States,English,Rock,Group,1989,8330.4,8328.6,5.6,8188.5,141.9,2026-07-01,37,1.703399596658024,False,"Garden Grove, California, U.S.",33.77889,-117.96028
 402,Bonez MC,Male,Germany,German,Hip-Hop,Solo,2006,8326.7,4696.4,3630.4,1125.8,7200.9,2026-07-01,20,86.47963779168217,False,"Hamburg, West Germany",53.55,10.0
-403,Bibi Blocksberg,Female,Germany,German,Children's Music,Solo,1980,8316.5,8317.8,0.0,8289.0,27.5,2026-07-01,46,0.33066794925750015,False,,,
+403,Bibi Blocksberg,Female,Germany,German,Children's Music,Solo,1980,8316.5,8316.5,0.0,8289.0,27.5,2026-07-01,46,0.33066794925750015,False,,,
 404,Milo j,Male,Argentina,Spanish,Hip-Hop,Solo,2021,8309.1,5592.0,2724.4,3545.8,4763.3,2026-07-01,5,57.326304894633594,False,"Morón, Buenos Aires, Argentina",-34.65,-58.617
 405,Jay Wheeler,Male,United States,Spanish,Reggaeton,Solo,2019,8282.3,6707.0,1607.4,999.5,7282.8,2026-07-01,7,87.93209615686465,False,"Salinas, Puerto Rico",17.977,-66.298
 406,felix jaehn,Male,Germany,English,EDM,Solo,2013,8278.7,4898.7,3389.6,53.5,8225.2,2026-07-01,13,99.3537632720113,False,"Hamburg, Germany",53.55,10.0
@@ -424,18 +424,18 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 422,Russ,Male,United States,English,Hip-Hop,Solo,2011,8043.6,7678.7,364.9,6527.6,1516.0,2026-07-01,15,18.847282311402854,False,"Secaucus, New Jersey, U.S.",40.781958,-74.067649
 423,Rae Sremmurd,Male,United States,English,Hip-Hop,Group,2013,8030.3,7270.4,754.2,4098.4,3931.9,2026-07-01,13,48.96330149558547,False,"Tupelo, Mississippi, U.S.",34.25972,-88.72583
 424,Jess Glynne,Female,United Kingdom,English,Pop,Solo,2014,8019.9,3097.3,4922.6,2755.3,5264.6,2026-07-01,12,65.64421002755645,True,"Hampstead, London, England",51.5541,-0.1744
-425,The Smiths,Male,United Kingdom,English,Rock,Group,1983,8014.7,8019.1,0.0,8014.7,0.0,2026-07-01,43,0.0,False,"Manchester, England",53.47944,-2.24528
-426,Eagles,Male,United States,English,Rock,Group,1972,7987.3,7990.9,0.0,7987.3,0.0,2026-07-01,54,0.0,False,"Los Angeles, California, U.S.",34.05,-118.25
-427,The Police,Male,United Kingdom,English,Rock,Group,1977,7976.6,7980.4,0.6,7960.2,16.4,2026-07-01,49,0.20560138404834136,False,"London, England",51.50722,-0.1275
-428,Phil Collins,Male,United Kingdom,English,Pop,Solo,1981,7940.4,7942.6,0.0,7116.9,823.5,2026-07-01,45,10.371014054707572,False,"London, England",51.50722,-0.1275
+425,The Smiths,Male,United Kingdom,English,Rock,Group,1983,8014.7,8014.7,0.0,8014.7,0.0,2026-07-01,43,0.0,False,"Manchester, England",53.47944,-2.24528
+426,Eagles,Male,United States,English,Rock,Group,1972,7987.3,7987.3,0.0,7987.3,0.0,2026-07-01,54,0.0,False,"Los Angeles, California, U.S.",34.05,-118.25
+427,The Police,Male,United Kingdom,English,Rock,Group,1977,7976.6,7976.6,0.6,7960.2,16.4,2026-07-01,49,0.20560138404834136,False,"London, England",51.50722,-0.1275
+428,Phil Collins,Male,United Kingdom,English,Pop,Solo,1981,7940.4,7940.4,0.0,7116.9,823.5,2026-07-01,45,10.371014054707572,False,"London, England",51.50722,-0.1275
 429,The Strokes,Male,United States,English,Rock,Group,2001,7934.8,4641.5,3299.4,7901.6,33.2,2026-07-01,25,0.4184100418410042,False,"New York City, New York, U.S.",40.7128,-74.0061
 430,Atif Aslam,Male,Pakistan,Urdu,Pop,Solo,2002,7934.5,2022.8,5906.0,723.0,7211.5,2026-07-01,24,90.88789463734325,True,"Wazirabad, Punjab, Pakistan",32.43528,74.11417
 431,Ovy On The Drums,Male,Colombia,Spanish,Reggaeton,Solo,2016,7921.6,7400.3,508.4,7.5,7914.1,2026-07-01,10,99.90532215713998,False,"Medellín, Colombia",6.23083,-75.59056
-432,Olivia Dean,Female,United Kingdom,English,Soul,Solo,2018,7892.9,7895.6,0.0,7164.5,728.4,2026-07-01,8,9.228547175309455,False,"Tottenham, London, England",51.5975,-0.06806
+432,Olivia Dean,Female,United Kingdom,English,Soul,Solo,2018,7892.9,7892.9,0.0,7164.5,728.4,2026-07-01,8,9.228547175309455,False,"Tottenham, London, England",51.5975,-0.06806
 433,Dire Straits,Male,United Kingdom,English,Rock,Group,1978,7891.3,7595.8,298.7,7890.8,0.5,2026-07-01,48,0.006336091645229557,False,"London, England",51.50722,-0.1275
 434,NewJeans,Female,South Korea,Korean,K-Pop,Group,2022,7886.9,7880.6,5.3,7566.0,320.9,2026-07-01,4,4.068772267937973,False,"Seoul, South Korea",37.56,126.99
 435,Avenged Sevenfold,Male,United States,English,Metal,Group,2001,7871.9,7152.0,706.6,7858.1,13.8,2026-07-01,25,0.17530710501911867,False,"Huntington Beach, California, U.S.",33.69278,-118.00028
-436,Ricardo Arjona,Male,Guatemala,Spanish,Latin,Solo,1985,7852.2,7854.4,4.0,7062.0,790.2,2026-07-01,41,10.063421716206923,False,"Jocotenango, Guatemala",14.58194,-90.74361
+436,Ricardo Arjona,Male,Guatemala,Spanish,Latin,Solo,1985,7852.2,7852.2,4.0,7062.0,790.2,2026-07-01,41,10.063421716206923,False,"Jocotenango, Guatemala",14.58194,-90.74361
 437,Los Ángeles Azules,Mixed,Mexico,Spanish,Latin,Group,1982,7838.9,7528.0,310.9,2829.8,5009.1,2026-07-01,44,63.90054727066299,False,"Iztapalapa, Mexico City, Mexico",19.35833,-99.09306
 438,Rex Orange County,Male,United Kingdom,English,Pop,Solo,2015,7824.1,6895.6,928.5,6188.5,1635.6,2026-07-01,11,20.904640789355962,False,"Grayshott, England",51.11031,-0.75437
 439,ScHoolboy Q,Male,United States,English,Hip-Hop,Solo,2008,7817.3,4590.4,3227.0,1655.2,6162.1,2025-07-01,17,78.82644902971614,False,"Wiesbaden, West Germany",50.0825,8.24
@@ -452,7 +452,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 450,Ryan Castro,Male,Colombia,Spanish,Reggaeton,Solo,2017,7645.2,4203.6,3448.5,1809.6,5835.6,2026-07-01,9,76.330246429132,False,"Bello, Antioquia, Colombia",6.333,-75.567
 451,Nelly Furtado,Female,Canada,English,Pop,Solo,2000,7628.1,6657.6,974.8,3569.0,4059.1,2026-07-01,26,53.212464440686404,False,"Victoria, British Columbia, Canada",48.42833,-123.36472
 452,Wesley Safadão,Male,Brazil,Portuguese,Latin,Solo,2003,7618.8,5257.8,2361.0,2908.3,4710.5,2026-07-01,23,61.82732188796136,False,"Fortaleza, Ceará, Brazil",-3.7275,-38.5275
-453,Disturbed,Male,United States,English,Metal,Group,2000,7612.3,7614.9,0.0,6849.1,763.2,2026-07-01,26,10.025879169239257,False,"Chicago, Illinois, U.S.",41.88194,-87.62778
+453,Disturbed,Male,United States,English,Metal,Group,2000,7612.3,7612.3,0.0,6849.1,763.2,2026-07-01,26,10.025879169239257,False,"Chicago, Illinois, U.S.",41.88194,-87.62778
 454,H.E.R.,Female,United States,English,R&B,Solo,2016,7608.2,3801.5,3806.7,2191.8,5416.4,2026-07-01,10,71.19160905338975,True,"Vallejo, California, U.S.",38.11306,-122.23583
 455,Rita Ora,Female,United Kingdom,English,Pop,Solo,2012,7596.7,3575.7,4021.0,2786.1,4810.6,2026-07-01,14,63.32486474390196,True,"Pristina, SFR Yugoslavia(now Kosovo)",42.66667,21.16667
 456,Kevin Gates,Male,United States,English,Hip-Hop,Solo,2007,7589.1,6273.4,1315.7,5418.2,2170.9,2026-07-01,19,28.605499993411605,False,"Baton Rouge, Louisiana, U.S.",30.4475,-91.17861
@@ -477,7 +477,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 475,Thomas Rhett,Male,United States,English,Country,Solo,2012,7337.5,3928.0,3422.3,5340.9,1996.6,2026-07-01,14,27.21090289608177,False,"Valdosta, Georgia, U.S.",30.84667,-83.28306
 476,MØ,Female,Denmark,English,Pop,Solo,2006,7335.2,6735.6,602.0,1341.8,5993.4,2026-07-01,20,81.70738357508998,False,"Ubberud, Odense, Denmark",55.39694,10.25583
 477,Five Finger Death Punch,Male,United States,English,Metal,Group,2007,7326.6,1671.1,5664.1,6816.6,510.0,2026-07-01,19,6.960936860208008,True,"Las Vegas, Nevada, U.S.",36.16917,-115.14056
-478,Kane Brown,Male,United States,English,Country,Solo,2014,7313.2,7318.3,8.3,2901.6,4411.6,2025-07-01,11,60.3237980637751,False,"Chattanooga, Tennessee, U.S.",35.04583,-85.30944
+478,Kane Brown,Male,United States,English,Country,Solo,2014,7313.2,7313.2,8.3,2901.6,4411.6,2025-07-01,11,60.3237980637751,False,"Chattanooga, Tennessee, U.S.",35.04583,-85.30944
 479,Laufey,Female,Iceland,English,Pop,Solo,2020,7286.8,4703.7,2609.5,6083.2,1203.6,2026-07-01,6,16.517538562880823,False,"Reykjavík, Iceland",64.14583,-21.9425
 480,Grupo Menos É Mais,Male,Brazil,Portuguese,Latin,Group,2016,7277.6,6836.9,455.9,3003.0,4274.6,2025-07-01,9,58.736396614268436,False,"Gama, Federal District, Brazil",-16.01944,-48.06694
 481,Nicki Nicole,Female,Argentina,Spanish,Latin,Solo,2019,7256.2,2470.4,4785.8,976.1,6280.1,2026-07-01,7,86.54805545602382,True,"Rosario, Santa Fe, Argentina",-32.9575,-60.63944
@@ -490,11 +490,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 488,Grupo Marca Registrada,Male,Mexico,Spanish,Regional Mexican,Group,2015,7123.4,5595.9,1527.5,3002.0,4121.4,2026-07-01,11,57.85720302102928,False,"Culiacán, Sinaloa, Mexico",24.80694,-107.39389
 489,benny blanco,Male,United States,English,Pop,Solo,2007,7114.1,4400.3,2716.0,3.9,7110.2,2026-07-01,19,99.94517929182891,False,"Reston, Virginia, U.S.",38.95889,-77.35861
 490,JID,Male,United States,English,Hip-Hop,Solo,2010,7073.7,2882.3,4191.4,1158.3,5915.4,2026-07-01,16,83.62525976504517,True,"Atlanta, Georgia, U.S.",33.74889,-84.39
-491,YNW Melly,Male,United States,English,Hip-Hop,Solo,2017,7061.3,7067.3,0.0,4346.8,2714.5,2026-07-01,9,38.44192995624035,False,"Gifford, Florida, U.S.",27.67556,-80.42528
+491,YNW Melly,Male,United States,English,Hip-Hop,Solo,2017,7061.3,7061.3,0.0,4346.8,2714.5,2026-07-01,9,38.44192995624035,False,"Gifford, Florida, U.S.",27.67556,-80.42528
 492,Juan Gabriel,Male,Mexico,Spanish,Latin,Solo,1971,7059.2,6505.8,557.1,5676.3,1382.9,2026-07-01,55,19.590038531278335,False,"Parácuaro, Michoacán, Mexico",19.14667,-102.21944
 493,Los Temerarios,Male,Mexico,Spanish,Latin,Group,1977,7059.2,6607.2,446.9,7059.2,0.0,2026-07-01,49,0.0,False,"Fresnillo, Zacatecas, Mexico",23.175,-102.8675
 494,Jason Mraz,Male,United States,English,Pop,Solo,2002,7048.5,6851.4,199.1,5805.0,1243.5,2026-07-01,24,17.642051500319216,False,"Mechanicsville, Virginia, U.S.",37.60389,-77.37222
-495,The Cure,Male,United Kingdom,English,Rock,Group,1979,7034.1,7035.0,3.3,6940.1,94.0,2026-07-01,47,1.3363472228145747,False,"Crawley, West Sussex, England",51.10917,-0.18722
+495,The Cure,Male,United Kingdom,English,Rock,Group,1979,7034.1,7034.1,3.3,6940.1,94.0,2026-07-01,47,1.3363472228145747,False,"Crawley, West Sussex, England",51.10917,-0.18722
 496,The Marías,Mixed,United States,English,Pop,Group,2017,7029.1,5774.4,1261.4,5705.9,1323.2,2026-07-01,9,18.824600588980097,False,"Los Angeles, California, US",34.05,-118.25
 497,Limp Bizkit,Male,United States,English,Nu Metal,Group,1997,7018.9,7018.4,5.4,6806.0,212.9,2026-07-01,29,3.0332388265967603,False,"Jacksonville, Florida, U.S.",30.32611,-81.65806
 498,Korn,Male,United States,English,Metal,Group,1994,6976.4,4188.4,2798.5,6414.9,561.5,2026-07-01,32,8.048563729143972,False,"Bakersfield, California, U.S.",35.3733,-119.0189

@@ -55,23 +55,23 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 53,Young Thug,Male,United States,English,Hip-Hop,Solo,2011,30933.8,10464.2,20472.3,2792.1,28141.7,2026-07-01
 54,Farruko,Male,United States,Spanish,Reggaeton,Solo,2009,29775.3,8548.7,21237.2,4615.9,25159.4,2026-07-01
 55,Shawn Mendes,Male,Canada,English,Pop,Solo,2014,29471.1,28781.0,699.0,22074.9,7396.2,2026-07-01
-56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29462.8,0.0,29449.0,0.0,2026-07-01
+56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29449.0,0.0,29449.0,0.0,2026-07-01
 57,Queen,Male,United Kingdom,English,Rock,Group,1973,29370.0,29307.6,70.8,26931.7,2438.3,2026-07-01
 58,Sam Smith,Male,United Kingdom,English,Pop,Solo,2012,29197.2,24125.8,5078.3,17995.2,11202.0,2026-07-01
-59,One Direction,Mixed,United Kingdom,English,Pop,Group,2011,28889.5,28898.2,0.0,28801.9,87.6,2026-07-01
+59,One Direction,Mixed,United Kingdom,English,Pop,Group,2011,28889.5,28889.5,0.0,28801.9,87.6,2026-07-01
 60,Metro Boomin,Male,United States,English,Hip-Hop,Solo,2013,28848.7,13945.2,14911.9,119.7,28729.0,2026-07-01
 61,Olivia Rodrigo,Female,United States,English,Pop,Solo,2021,28799.7,28797.6,2.2,26750.5,2049.2,2026-07-01
-62,Adele,Female,United Kingdom,English,Pop,Solo,2008,28690.5,28699.5,0.0,28537.7,152.8,2026-07-01
+62,Adele,Female,United Kingdom,English,Pop,Solo,2008,28690.5,28690.5,0.0,28537.7,152.8,2026-07-01
 63,Pritam,Male,India,Hindi,Pop,Solo,2001,28543.9,25181.4,3362.5,11.7,28532.2,2026-07-01
 64,Katy Perry,Female,United States,English,Pop,Solo,2001,28248.0,25287.5,2977.8,19629.7,8618.3,2026-07-01
 65,Gunna,Male,United States,English,Hip-Hop,Solo,2013,28195.8,12491.3,15715.6,7949.8,20246.0,2026-07-01
-66,Arctic Monkeys,Male,United Kingdom,English,Rock,Group,2005,28155.4,28166.2,0.0,28130.4,25.0,2026-07-01
+66,Arctic Monkeys,Male,United Kingdom,English,Rock,Group,2005,28155.4,28155.4,0.0,28130.4,25.0,2026-07-01
 67,Fuerza Regida,Male,United States,Spanish,Latin,Group,2018,27466.8,19814.7,7652.1,11576.2,15890.6,2026-07-01
 68,Junior H,Male,Mexico,Spanish,Regional Mexican,Solo,2019,27406.8,18341.2,9084.4,13658.7,13748.1,2026-07-01
 69,"Tyler, The Creator",Male,United States,English,Hip-Hop,Solo,2009,27125.8,23925.9,3208.7,11656.5,15469.3,2026-07-01
 70,Selena Gomez,Female,United States,English,Pop,Solo,2008,26895.1,16017.5,10884.4,10921.5,15973.6,2026-07-01
 71,Ty Dolla $ign,Male,United States,English,R&B,Solo,2011,26465.2,5073.8,21394.8,318.4,26146.8,2026-07-01
-72,The Beatles,Male,United Kingdom,English,Rock,Group,1962,26130.5,26138.7,2.2,26123.0,7.5,2026-07-01
+72,The Beatles,Male,United Kingdom,English,Rock,Group,1962,26130.5,26130.5,2.2,26123.0,7.5,2026-07-01
 73,Pitbull,Male,United States,English,Pop,Solo,2004,25875.8,18250.9,7641.0,2321.7,23554.1,2026-07-01
 74,Nicky Jam,Male,United States,Spanish,Reggaeton,Solo,1995,25875.4,11175.4,14672.0,2972.5,22902.9,2026-07-01
 75,Playboi Carti,Male,United States,English,Hip-Hop,Solo,2011,25818.4,15382.2,10446.9,10109.8,15708.6,2026-07-01
@@ -90,7 +90,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 88,Twenty One Pilots,Male,United States,English,Alternative,Group,2009,22475.8,22215.2,269.1,22142.6,333.2,2026-07-01
 89,Disney,Mixed,United States,English,Soundtrack,Group,1949,22236.1,287.8,21966.6,0.0,22236.1,2026-07-01
 90,Arcángel,Male,United States,Spanish,Reggaeton,Solo,2004,21937.3,8927.4,13023.3,3007.0,18930.3,2026-07-01
-91,Red Hot Chili Peppers,Mixed,United States,English,Rock,Group,1984,21873.8,21884.2,0.0,21872.4,1.4,2026-07-01
+91,Red Hot Chili Peppers,Mixed,United States,English,Rock,Group,1984,21873.8,21873.8,0.0,21872.4,1.4,2026-07-01
 92,Camila Cabello,Female,Cuba,English,Pop,Solo,2012,21546.2,12365.6,9186.0,6409.3,15136.9,2026-07-01
 93,$uicideboy$,Male,United States,English,Hip-Hop,Group,2014,21202.3,20357.3,851.6,16646.9,4555.4,2026-07-01
 94,OneRepublic,Mixed,United States,English,Pop,Group,2007,21182.2,19519.4,1669.7,17506.6,3675.6,2026-07-01
@@ -134,7 +134,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 132,Luis Miguel,Male,Mexico,Spanish,Latin,Solo,1982,17314.1,17301.5,20.0,17281.0,33.1,2026-07-01
 133,Demi Lovato,Female,United States,English,Pop,Solo,2008,17119.5,11625.6,5498.6,10006.0,7113.5,2026-07-01
 134,Akon,Male,Senegal,English,R&B,Solo,2004,17056.0,8007.4,9059.5,4403.1,12652.9,2026-07-01
-135,AC/DC,Male,Australia,English,Rock,Group,1975,17010.5,17018.0,0.0,17010.5,0.0,2026-07-01
+135,AC/DC,Male,Australia,English,Rock,Group,1975,17010.5,17010.5,0.0,17010.5,0.0,2026-07-01
 136,Sebastian Yatra,Male,Colombia,Spanish,Latin,Solo,2013,16984.3,10969.8,6018.9,4419.3,12565.0,2026-07-01
 137,Carín León,Male,Mexico,Spanish,Regional Mexican,Solo,2010,16969.4,10480.8,6497.7,7429.1,9540.3,2026-07-01
 138,Alan Walker,Male,Norway,English,EDM,Solo,2014,16893.4,13879.3,3019.1,5321.5,11571.9,2026-07-01
@@ -142,11 +142,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 140,Fleetwood Mac,Mixed,United Kingdom,English,Rock,Group,1967,16577.5,16577.5,0.0,16567.4,10.1,2026-07-01
 141,Hozier,Male,Ireland,English,Rock,Solo,2013,16556.5,15920.4,641.8,15519.5,1037.0,2026-07-01
 142,Ellie Goulding,Female,United Kingdom,English,Pop,Solo,2009,16553.3,11362.1,5197.6,8685.9,7867.4,2026-07-01
-143,Radiohead,Male,United Kingdom,English,Rock,Group,1992,16454.9,16461.5,3.0,16382.5,72.4,2026-07-01
+143,Radiohead,Male,United Kingdom,English,Rock,Group,1992,16454.9,16454.9,3.0,16382.5,72.4,2026-07-01
 144,Big Sean,Male,United States,English,Hip-Hop,Solo,2007,16428.9,12009.4,4364.5,2139.0,14289.9,2026-07-01
 145,Flo Rida,Male,United States,English,Hip-Hop,Solo,2007,16366.1,14784.2,1492.7,4359.8,12006.3,2026-07-01
 146,P!nk,Female,United States,English,Pop,Solo,2000,16271.6,7125.4,9125.0,11023.0,5248.6,2026-07-01
-147,Nirvana,Male,United States,English,Rock,Group,1989,16228.7,16236.0,0.0,16228.7,0.0,2026-07-01
+147,Nirvana,Male,United States,English,Rock,Group,1989,16228.7,16228.7,0.0,16228.7,0.0,2026-07-01
 148,Pop Smoke,Male,United States,English,Hip-Hop,Solo,2018,16217.4,14631.5,1588.4,7841.6,8375.8,2026-07-01
 149,Britney Spears,Female,United States,English,Pop,Solo,1998,16148.3,14108.3,2048.1,13480.8,2667.5,2026-07-01
 150,James Arthur,Male,United Kingdom,English,Pop,Solo,2012,16111.6,14817.7,1297.6,12881.3,3230.3,2026-07-01
@@ -191,7 +191,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 189,Jul,Male,France,French,Hip-Hop,Solo,2013,14127.8,11142.3,2993.2,8903.2,5224.6,2026-07-01
 190,2Pac,Male,United States,English,Hip-Hop,Solo,1991,14116.7,13659.9,462.4,5423.2,8693.5,2026-07-01
 191,Gorillaz,Male,United Kingdom,English,Alternative,Group,2001,14104.4,14087.5,23.4,3963.9,10140.5,2026-07-01
-192,Lewis Capaldi,Male,United Kingdom,English,Pop,Solo,2017,14087.8,14091.2,0.0,13608.5,479.3,2026-07-01
+192,Lewis Capaldi,Male,United Kingdom,English,Pop,Solo,2017,14087.8,14087.8,0.0,13608.5,479.3,2026-07-01
 193,Grupo Frontera,Male,United States,Spanish,Regional Mexican,Group,2022,13999.3,8094.6,5914.6,2001.5,11997.8,2025-07-01
 194,Camilo,Male,Colombia,Spanish,Pop,Solo,2007,13994.1,8290.1,5703.9,3475.3,10518.8,2026-07-01
 195,Lenny Tavárez,Male,United States,Spanish,Reggaeton,Solo,2009,13994.0,944.9,13049.1,136.0,13858.0,2026-07-01
@@ -200,7 +200,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 198,Bryson Tiller,Male,United States,English,R&B,Solo,2011,13890.6,13739.5,155.6,8915.5,4975.1,2026-07-01
 199,Rels B,Male,Spain,Spanish,Hip-Hop,Solo,2014,13734.1,11278.9,2462.0,8953.7,4780.4,2026-07-01
 200,Roddy Ricch,Male,United States,English,Hip-Hop,Solo,2017,13692.0,6665.0,7030.0,4971.3,8720.7,2026-07-01
-201,Guns N' Roses,Male,United States,English,Rock,Group,1985,13683.0,13689.3,0.0,13682.2,0.8,2026-07-01
+201,Guns N' Roses,Male,United States,English,Rock,Group,1985,13683.0,13683.0,0.0,13682.2,0.8,2026-07-01
 202,Mariah Carey,Female,United States,English,Pop,Solo,1990,13650.2,12396.8,1258.3,10348.7,3301.5,2026-07-01
 203,Noah Kahan,Male,United States,English,Folk,Solo,2017,13543.1,12815.1,728.0,10726.1,2817.0,2026-07-01
 204,Megan Thee Stallion,Female,United States,English,Hip-Hop,Solo,2016,13532.0,7853.3,5683.7,4660.7,8871.3,2026-07-01
@@ -209,19 +209,19 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 207,Martin Garrix,Male,Netherlands,English,EDM,Solo,2012,13468.7,12222.3,1249.7,1202.8,12265.9,2026-07-01
 208,Banda MS de Sergio Lizárraga,Male,Mexico,Spanish,Regional Mexican,Group,2003,13433.6,12366.7,1072.9,11154.7,2278.9,2026-07-01
 209,Pink Floyd,Male,United Kingdom,English,Rock,Group,1967,13404.2,11623.7,1790.5,13400.7,3.5,2026-07-01
-210,mgk,Male,United States,English,Hip-Hop,Solo,2006,13398.3,13409.8,0.0,4665.5,8732.8,2026-07-01
+210,mgk,Male,United States,English,Hip-Hop,Solo,2006,13398.3,13398.3,0.0,4665.5,8732.8,2026-07-01
 211,Wisin & Yandel,Male,United States,Spanish,Reggaeton,Group,1998,13323.2,8971.1,4360.5,5734.4,7588.8,2026-07-01
 212,Dr. Dre,Male,United States,English,Hip-Hop,Solo,1984,13320.3,8568.7,4751.6,464.4,12855.9,2026-07-01
 213,Mora,Male,United States,Spanish,Reggaeton,Solo,2017,13291.0,10113.7,3183.3,4068.1,9222.9,2026-07-01
-214,Cigarettes After Sex,Mixed,United States,English,Alternative,Group,2008,13287.0,13294.9,0.0,13287.0,0.0,2026-07-01
+214,Cigarettes After Sex,Mixed,United States,English,Alternative,Group,2008,13287.0,13287.0,0.0,13287.0,0.0,2026-07-01
 215,Childish Gambino,Male,United States,English,Hip-Hop,Solo,2008,13281.8,12309.2,978.1,11171.3,2110.5,2026-07-01
 216,Wisin,Male,United States,Spanish,Reggaeton,Solo,2000,13273.4,4702.2,8580.5,575.4,12698.0,2026-07-01
 217,Major Lazer,Mixed,United States,English,EDM,Group,2009,13220.4,11619.7,1604.0,45.4,13175.0,2026-07-01
 218,John Mayer,Male,United States,English,Pop,Solo,1999,13208.3,12134.4,1076.8,11821.4,1386.9,2026-07-01
 219,Miguel,Male,United States,English,R&B,Solo,2010,13065.7,7612.4,5460.1,5541.7,7524.0,2026-07-01
 220,Lil Nas X,Male,United States,English,Hip-Hop,Solo,2018,13039.8,12982.3,59.7,7413.1,5626.7,2026-07-01
-221,System Of A Down,Male,United States,English,Metal,Group,1998,13009.4,13017.1,0.0,12963.5,45.9,2026-07-01
-222,Logic,Male,United States,English,Hip-Hop,Solo,2009,12994.4,12999.7,0.0,5593.4,7401.0,2026-07-01
+221,System Of A Down,Male,United States,English,Metal,Group,1998,13009.4,13009.4,0.0,12963.5,45.9,2026-07-01
+222,Logic,Male,United States,English,Hip-Hop,Solo,2009,12994.4,12994.4,0.0,5593.4,7401.0,2026-07-01
 223,ABBA,Mixed,Sweden,English,Pop,Group,1972,12992.2,10479.5,2516.3,12992.2,0.0,2026-07-01
 224,Becky G,Female,United States,Spanish,Latin,Solo,2013,12985.2,8772.2,4216.8,2160.8,10824.4,2026-07-01
 225,Yandel,Male,United States,Spanish,Reggaeton,Solo,2003,12929.7,5938.5,6997.8,1490.1,11439.6,2026-07-01
@@ -258,11 +258,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 256,MC Ryan SP,Male,Brazil,Portuguese,Hip-Hop,Solo,2019,11715.1,1404.1,10305.2,7.7,11707.4,2026-07-01
 257,Chris Stapleton,Male,United States,English,Country,Solo,2015,11678.7,9802.2,1883.1,9721.8,1956.9,2026-07-01
 258,French Montana,Male,Morocco,English,Hip-Hop,Solo,2002,11640.6,6067.8,5576.2,325.2,11315.4,2026-07-01
-259,Melanie Martinez,Female,United States,English,Pop,Solo,2014,11632.9,11637.4,0.0,11489.7,143.2,2026-07-01
+259,Melanie Martinez,Female,United States,English,Pop,Solo,2014,11632.9,11632.9,0.0,11489.7,143.2,2026-07-01
 260,Elvis Presley,Male,United States,English,Rock,Solo,1954,11588.8,11545.0,47.3,10653.5,935.3,2025-07-01
 261,Rick Ross,Male,United States,English,Hip-Hop,Solo,2006,11575.2,3209.4,8365.8,747.3,10827.9,2026-07-01
 262,Cris MJ,Male,Chile,Spanish,Reggaeton,Solo,2019,11566.2,7224.2,4349.4,4663.0,6903.2,2026-07-01
-263,Zedd,Male,Russia,English,EDM,Solo,2010,11481.4,11486.5,0.0,235.7,11245.7,2026-07-01
+263,Zedd,Male,Russia,English,EDM,Solo,2010,11481.4,11481.4,0.0,235.7,11245.7,2026-07-01
 264,Paramore,Mixed,United States,English,Rock,Group,2005,11480.4,8241.1,3243.6,11420.3,60.1,2026-07-01
 265,Chance the Rapper,Male,United States,English,Hip-Hop,Solo,2012,11475.1,3956.3,7518.7,545.7,10929.4,2026-07-01
 266,Ninho,Male,France,French,Hip-Hop,Solo,2017,11459.5,7069.7,4399.6,5201.4,6258.1,2026-07-01
@@ -273,9 +273,9 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 271,Skrillex,Male,United States,English,EDM,Solo,2010,11198.8,5328.3,5873.2,961.9,10236.9,2026-07-01
 272,DJ Khaled,Male,United States,English,Hip-Hop,Solo,2006,11196.0,10287.7,908.3,656.6,10539.4,2026-07-01
 273,Wizkid,Male,Nigeria,English,Afrobeats,Solo,2011,11149.0,3260.0,7882.2,1292.0,9857.0,2026-07-01
-274,Oasis,Male,United Kingdom,English,Rock,Group,1994,11063.6,11073.6,0.0,11061.4,2.2,2026-07-01
+274,Oasis,Male,United Kingdom,English,Rock,Group,1994,11063.6,11063.6,0.0,11061.4,2.2,2026-07-01
 275,Christina Aguilera,Female,United States,English,Pop,Solo,1999,11060.5,6055.9,5004.6,4661.1,6399.4,2026-07-01
-276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11056.2,0.0,11051.4,0.0,2026-07-01
+276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11051.4,0.0,11051.4,0.0,2026-07-01
 277,Irshad Kamil,Male,India,Hindi,Filmi,Solo,2004,11014.9,5793.9,5236.3,0.0,11014.9,2026-07-01
 278,Little Mix,Female,United Kingdom,English,Pop,Group,2011,10985.7,0.0,11024.9,6916.9,4068.8,2026-07-01
 279,Beéle,Male,Colombia,Spanish,Reggaeton,Solo,2019,10974.0,9511.5,1474.2,3645.8,7328.2,2026-07-01
@@ -283,11 +283,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 281,Mitski,Female,Japan,English,Alternative,Solo,2012,10939.4,9358.8,1614.9,10795.1,144.3,2026-07-01
 282,Tainy,Male,United States,Spanish,Reggaeton,Solo,2006,10933.4,10905.7,38.0,8.1,10925.3,2026-07-01
 283,Zé Neto & Cristiano,Male,Brazil,Portuguese,Sertanejo,Group,2011,10914.2,9203.4,1721.9,8573.2,2341.0,2026-07-01
-284,Rammstein,Male,Germany,German,Metal,Group,1995,10902.6,10910.3,0.0,10773.4,129.2,2026-07-01
+284,Rammstein,Male,Germany,German,Metal,Group,1995,10902.6,10902.6,0.0,10773.4,129.2,2026-07-01
 285,Labrinth,Male,United Kingdom,English,Pop,Solo,2010,10783.2,7412.3,3373.2,5819.8,4963.4,2026-07-01
 286,Chencho Corleone,Male,United States,Spanish,Reggaeton,Solo,1999,10776.2,10712.3,63.9,291.9,10484.3,2026-07-01
 287,Darell,Male,United States,Spanish,Reggaeton,Solo,2010,10772.0,595.6,10180.6,689.2,10082.8,2026-07-01
-288,Bon Jovi,Male,United States,English,Rock,Group,1984,10771.3,10772.2,0.6,10575.9,195.4,2026-07-01
+288,Bon Jovi,Male,United States,English,Rock,Group,1984,10771.3,10771.3,0.6,10575.9,195.4,2026-07-01
 289,The Killers,Male,United States,English,Rock,Group,2004,10767.6,1893.8,8878.2,10569.4,198.2,2026-07-01
 290,blink-182,Male,United States,English,Rock,Group,1995,10760.4,10630.4,133.8,10584.7,175.7,2026-07-01
 291,Summer Walker,Female,United States,English,R&B,Solo,2018,10756.4,7776.1,2980.3,3834.9,6921.5,2026-07-01
@@ -309,7 +309,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 307,Burna Boy,Male,Nigeria,English,Afrobeats,Solo,2012,10290.6,2289.2,8003.8,4395.8,5894.8,2026-07-01
 308,Danny Ocean,Male,Venezuela,Spanish,Latin,Solo,2009,10234.3,8102.5,2138.3,6955.0,3279.3,2026-07-01
 309,Meek Mill,Male,United States,English,Hip-Hop,Solo,2003,10231.2,7551.1,2685.0,2118.4,8112.8,2026-07-01
-310,My Chemical Romance,Male,United States,English,Rock,Group,2002,10180.2,10185.8,0.0,10132.8,47.4,2026-07-01
+310,My Chemical Romance,Male,United States,English,Rock,Group,2002,10180.2,10180.2,0.0,10132.8,47.4,2026-07-01
 311,Alessia Cara,Female,Canada,English,Pop,Solo,2015,10179.3,6431.1,3750.4,5420.2,4759.1,2026-07-01
 312,Vishal-Shekhar,Male,India,Hindi,Filmi,Group,1999,10165.0,8858.9,1312.6,6.7,10158.3,2026-07-01
 313,Paulo Londra,Male,Argentina,Spanish,Hip-Hop,Solo,2017,10160.5,8082.0,2081.7,6415.1,3745.4,2026-07-01
@@ -321,12 +321,12 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 319,Central Cee,Male,United Kingdom,English,Hip-Hop,Solo,2014,10095.5,6587.0,3508.5,5050.9,5044.6,2026-07-01
 320,League of Legends,Mixed,United States,English,Soundtrack,Group,2009,10048.3,3456.4,6591.9,257.0,9791.3,2026-07-01
 321,Mac DeMarco,Male,Canada,English,Rock,Solo,2012,9970.2,9813.7,161.5,9795.8,174.4,2026-07-01
-322,Benson Boone,Male,United States,English,Pop,Solo,2021,9949.6,9956.4,0.0,9911.9,37.7,2026-07-01
+322,Benson Boone,Male,United States,English,Pop,Solo,2021,9949.6,9949.6,0.0,9911.9,37.7,2026-07-01
 323,Dalex,Male,United States,Spanish,Reggaeton,Solo,2014,9948.7,4105.3,5843.4,471.7,9477.0,2026-07-01
 324,Nickelback,Male,Canada,English,Rock,Group,1996,9933.4,9932.9,6.1,9864.7,68.7,2026-07-01
 325,Marc Anthony,Male,United States,Spanish,Latin,Solo,1988,9914.5,6239.0,3689.5,5931.4,3983.1,2026-07-01
-326,Maná,Mixed,Mexico,Spanish,Rock,Group,1987,9914.4,9921.1,0.0,7817.7,2096.7,2026-07-01
-327,Led Zeppelin,Male,United Kingdom,English,Rock,Group,1969,9909.5,9912.8,0.0,9909.5,0.0,2026-07-01
+326,Maná,Mixed,Mexico,Spanish,Rock,Group,1987,9914.4,9914.4,0.0,7817.7,2096.7,2026-07-01
+327,Led Zeppelin,Male,United Kingdom,English,Rock,Group,1969,9909.5,9909.5,0.0,9909.5,0.0,2026-07-01
 328,Måneskin,Mixed,Italy,Italian,Rock,Group,2017,9899.4,9883.0,20.1,9351.9,547.5,2026-07-01
 329,Florida Georgia Line,Male,United States,English,Country,Group,2010,9869.3,6437.0,3432.3,4558.7,5310.6,2026-07-01
 330,Luis Fonsi,Male,United States,Spanish,Latin,Solo,1998,9862.6,4889.8,4976.4,1538.9,8323.7,2026-07-01
@@ -367,7 +367,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 365,Jonas Brothers,Male,United States,English,Pop,Group,2006,8909.9,6844.4,2067.7,6517.9,2392.0,2026-07-01
 366,Hans Zimmer,Male,Germany,German,Soundtrack,Solo,1977,8906.9,8155.5,751.4,5041.5,3865.4,2026-07-01
 367,Julia Michaels,Female,United States,English,Pop,Solo,2010,8899.6,4219.1,4681.7,2876.3,6023.3,2026-07-01
-368,Deftones,Male,United States,English,Metal,Group,1995,8848.3,8855.1,0.0,8823.4,24.9,2026-07-01
+368,Deftones,Male,United States,English,Metal,Group,1995,8848.3,8848.3,0.0,8823.4,24.9,2026-07-01
 369,Clairo,Female,United States,English,Pop,Solo,2012,8831.0,6995.1,1840.3,6603.2,2227.8,2026-07-01
 370,Whitney Houston,Female,United States,English,R&B,Solo,1985,8828.8,7564.4,1267.8,6762.6,2066.2,2026-07-01
 371,Tove Lo,Female,Sweden,English,Pop,Solo,2006,8809.4,5689.4,3122.8,4223.1,4586.3,2026-07-01
@@ -395,14 +395,14 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 393,NLE Choppa,Male,United States,English,Hip-Hop,Solo,2018,8453.7,6568.5,1885.2,4039.2,4414.5,2026-07-01
 394,GIMS,Male,DR Congo,French,Hip-Hop,Solo,2013,8439.5,6942.6,1509.4,3538.8,4900.7,2026-07-01
 395,Calibre 50,Male,Mexico,Spanish,Regional Mexican,Group,2010,8433.8,7838.5,603.3,7244.3,1189.5,2026-07-01
-396,Chappell Roan,Female,United States,English,Pop,Solo,2017,8382.9,8387.8,0.0,8380.3,2.6,2026-07-01
+396,Chappell Roan,Female,United States,English,Pop,Solo,2017,8382.9,8382.9,0.0,8380.3,2.6,2026-07-01
 397,Stevie Wonder,Male,United States,English,Soul,Solo,1962,8371.5,7723.5,648.0,7485.7,885.8,2026-07-01
 398,Juicy J,Male,United States,English,Hip-Hop,Solo,1991,8370.9,1884.2,6486.7,175.8,8195.1,2026-07-01
 399,Mark Ronson,Male,United Kingdom,English,Pop,Solo,2003,8366.3,6159.1,2210.1,10.3,8356.0,2026-07-01
 400,Kelly Clarkson,Female,United States,English,Pop,Solo,2002,8339.3,7864.3,477.4,7297.4,1041.9,2026-07-01
 401,The Offspring,Male,United States,English,Rock,Group,1989,8330.4,8328.6,5.6,8188.5,141.9,2026-07-01
 402,Bonez MC,Male,Germany,German,Hip-Hop,Solo,2006,8326.7,4696.4,3630.4,1125.8,7200.9,2026-07-01
-403,Bibi Blocksberg,Female,Germany,German,Children's Music,Solo,1980,8316.5,8317.8,0.0,8289.0,27.5,2026-07-01
+403,Bibi Blocksberg,Female,Germany,German,Children's Music,Solo,1980,8316.5,8316.5,0.0,8289.0,27.5,2026-07-01
 404,Milo j,Male,Argentina,Spanish,Hip-Hop,Solo,2021,8309.1,5592.0,2724.4,3545.8,4763.3,2026-07-01
 405,Jay Wheeler,Male,United States,Spanish,Reggaeton,Solo,2019,8282.3,6707.0,1607.4,999.5,7282.8,2026-07-01
 406,felix jaehn,Male,Germany,English,EDM,Solo,2013,8278.7,4898.7,3389.6,53.5,8225.2,2026-07-01
@@ -424,18 +424,18 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 422,Russ,Male,United States,English,Hip-Hop,Solo,2011,8043.6,7678.7,364.9,6527.6,1516.0,2026-07-01
 423,Rae Sremmurd,Male,United States,English,Hip-Hop,Group,2013,8030.3,7270.4,754.2,4098.4,3931.9,2026-07-01
 424,Jess Glynne,Female,United Kingdom,English,Pop,Solo,2014,8019.9,3097.3,4922.6,2755.3,5264.6,2026-07-01
-425,The Smiths,Male,United Kingdom,English,Rock,Group,1983,8014.7,8019.1,0.0,8014.7,0.0,2026-07-01
-426,Eagles,Male,United States,English,Rock,Group,1972,7987.3,7990.9,0.0,7987.3,0.0,2026-07-01
-427,The Police,Male,United Kingdom,English,Rock,Group,1977,7976.6,7980.4,0.6,7960.2,16.4,2026-07-01
-428,Phil Collins,Male,United Kingdom,English,Pop,Solo,1981,7940.4,7942.6,0.0,7116.9,823.5,2026-07-01
+425,The Smiths,Male,United Kingdom,English,Rock,Group,1983,8014.7,8014.7,0.0,8014.7,0.0,2026-07-01
+426,Eagles,Male,United States,English,Rock,Group,1972,7987.3,7987.3,0.0,7987.3,0.0,2026-07-01
+427,The Police,Male,United Kingdom,English,Rock,Group,1977,7976.6,7976.6,0.6,7960.2,16.4,2026-07-01
+428,Phil Collins,Male,United Kingdom,English,Pop,Solo,1981,7940.4,7940.4,0.0,7116.9,823.5,2026-07-01
 429,The Strokes,Male,United States,English,Rock,Group,2001,7934.8,4641.5,3299.4,7901.6,33.2,2026-07-01
 430,Atif Aslam,Male,Pakistan,Urdu,Pop,Solo,2002,7934.5,2022.8,5906.0,723.0,7211.5,2026-07-01
 431,Ovy On The Drums,Male,Colombia,Spanish,Reggaeton,Solo,2016,7921.6,7400.3,508.4,7.5,7914.1,2026-07-01
-432,Olivia Dean,Female,United Kingdom,English,Soul,Solo,2018,7892.9,7895.6,0.0,7164.5,728.4,2026-07-01
+432,Olivia Dean,Female,United Kingdom,English,Soul,Solo,2018,7892.9,7892.9,0.0,7164.5,728.4,2026-07-01
 433,Dire Straits,Male,United Kingdom,English,Rock,Group,1978,7891.3,7595.8,298.7,7890.8,0.5,2026-07-01
 434,NewJeans,Female,South Korea,Korean,K-Pop,Group,2022,7886.9,7880.6,5.3,7566.0,320.9,2026-07-01
 435,Avenged Sevenfold,Male,United States,English,Metal,Group,2001,7871.9,7152.0,706.6,7858.1,13.8,2026-07-01
-436,Ricardo Arjona,Male,Guatemala,Spanish,Latin,Solo,1985,7852.2,7854.4,4.0,7062.0,790.2,2026-07-01
+436,Ricardo Arjona,Male,Guatemala,Spanish,Latin,Solo,1985,7852.2,7852.2,4.0,7062.0,790.2,2026-07-01
 437,Los Ángeles Azules,Mixed,Mexico,Spanish,Latin,Group,1982,7838.9,7528.0,310.9,2829.8,5009.1,2026-07-01
 438,Rex Orange County,Male,United Kingdom,English,Pop,Solo,2015,7824.1,6895.6,928.5,6188.5,1635.6,2026-07-01
 439,ScHoolboy Q,Male,United States,English,Hip-Hop,Solo,2008,7817.3,4590.4,3227.0,1655.2,6162.1,2025-07-01
@@ -452,7 +452,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 450,Ryan Castro,Male,Colombia,Spanish,Reggaeton,Solo,2017,7645.2,4203.6,3448.5,1809.6,5835.6,2026-07-01
 451,Nelly Furtado,Female,Canada,English,Pop,Solo,2000,7628.1,6657.6,974.8,3569.0,4059.1,2026-07-01
 452,Wesley Safadão,Male,Brazil,Portuguese,Latin,Solo,2003,7618.8,5257.8,2361.0,2908.3,4710.5,2026-07-01
-453,Disturbed,Male,United States,English,Metal,Group,2000,7612.3,7614.9,0.0,6849.1,763.2,2026-07-01
+453,Disturbed,Male,United States,English,Metal,Group,2000,7612.3,7612.3,0.0,6849.1,763.2,2026-07-01
 454,H.E.R.,Female,United States,English,R&B,Solo,2016,7608.2,3801.5,3806.7,2191.8,5416.4,2026-07-01
 455,Rita Ora,Female,United Kingdom,English,Pop,Solo,2012,7596.7,3575.7,4021.0,2786.1,4810.6,2026-07-01
 456,Kevin Gates,Male,United States,English,Hip-Hop,Solo,2007,7589.1,6273.4,1315.7,5418.2,2170.9,2026-07-01
@@ -477,7 +477,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 475,Thomas Rhett,Male,United States,English,Country,Solo,2012,7337.5,3928.0,3422.3,5340.9,1996.6,2026-07-01
 476,MØ,Female,Denmark,English,Pop,Solo,2006,7335.2,6735.6,602.0,1341.8,5993.4,2026-07-01
 477,Five Finger Death Punch,Male,United States,English,Metal,Group,2007,7326.6,1671.1,5664.1,6816.6,510.0,2026-07-01
-478,Kane Brown,Male,United States,English,Country,Solo,2014,7313.2,7318.3,8.3,2901.6,4411.6,2025-07-01
+478,Kane Brown,Male,United States,English,Country,Solo,2014,7313.2,7313.2,8.3,2901.6,4411.6,2025-07-01
 479,Laufey,Female,Iceland,English,Pop,Solo,2020,7286.8,4703.7,2609.5,6083.2,1203.6,2026-07-01
 480,Grupo Menos É Mais,Male,Brazil,Portuguese,Latin,Group,2016,7277.6,6836.9,455.9,3003.0,4274.6,2025-07-01
 481,Nicki Nicole,Female,Argentina,Spanish,Latin,Solo,2019,7256.2,2470.4,4785.8,976.1,6280.1,2026-07-01
@@ -490,11 +490,11 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 488,Grupo Marca Registrada,Male,Mexico,Spanish,Regional Mexican,Group,2015,7123.4,5595.9,1527.5,3002.0,4121.4,2026-07-01
 489,benny blanco,Male,United States,English,Pop,Solo,2007,7114.1,4400.3,2716.0,3.9,7110.2,2026-07-01
 490,JID,Male,United States,English,Hip-Hop,Solo,2010,7073.7,2882.3,4191.4,1158.3,5915.4,2026-07-01
-491,YNW Melly,Male,United States,English,Hip-Hop,Solo,2017,7061.3,7067.3,0.0,4346.8,2714.5,2026-07-01
+491,YNW Melly,Male,United States,English,Hip-Hop,Solo,2017,7061.3,7061.3,0.0,4346.8,2714.5,2026-07-01
 492,Juan Gabriel,Male,Mexico,Spanish,Latin,Solo,1971,7059.2,6505.8,557.1,5676.3,1382.9,2026-07-01
 493,Los Temerarios,Male,Mexico,Spanish,Latin,Group,1977,7059.2,6607.2,446.9,7059.2,0.0,2026-07-01
 494,Jason Mraz,Male,United States,English,Pop,Solo,2002,7048.5,6851.4,199.1,5805.0,1243.5,2026-07-01
-495,The Cure,Male,United Kingdom,English,Rock,Group,1979,7034.1,7035.0,3.3,6940.1,94.0,2026-07-01
+495,The Cure,Male,United Kingdom,English,Rock,Group,1979,7034.1,7034.1,3.3,6940.1,94.0,2026-07-01
 496,The Marías,Mixed,United States,English,Pop,Group,2017,7029.1,5774.4,1261.4,5705.9,1323.2,2026-07-01
 497,Limp Bizkit,Male,United States,English,Nu Metal,Group,1997,7018.9,7018.4,5.4,6806.0,212.9,2026-07-01
 498,Korn,Male,United States,English,Metal,Group,1994,6976.4,4188.4,2798.5,6414.9,561.5,2026-07-01
