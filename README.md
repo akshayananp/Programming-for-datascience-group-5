@@ -109,3 +109,12 @@ The notebook was last run with Python 3.14 and these package versions:
 | geopandas | 1.2.1 |
 
 GeoPandas also needs `shapely` (installed with it), and the interactive hub map (`GeoDataFrame.explore`) needs `folium` and `mapclassify`. Firefox is only needed if you rerun the scraping.
+
+## License
+
+The code and analysis in this repository are released under the [MIT License](LICENSE).
+
+The license covers our own code only. It does **not** cover the data:
+- `artist_streams.csv` was provided for the course, and its terms are set by the course and its original source.
+- The birthplaces and coordinates in `artists_with_coordinates.csv` were scraped from Wikipedia, whose content is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `tracks.csv` (in `tracks.zip`) comes from the Kaggle dataset linked above and is subject to the license shown on its Kaggle page.
